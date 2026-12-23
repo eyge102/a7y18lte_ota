@@ -1,13 +1,23 @@
-{
-  "response": [
-    {
-      "datetime": 1798050840,
-      "filename": "lineage-24.0-20261223-UNOFFICIAL-a7y18lte-v5.zip",
-      "id": "486b9b139cf1bb94220ed2a4105e9e59a1bfd84ffed391bc0a338dc8894b2598",
-      "romtype": "UNOFFICIAL",
-      "size": 1071200568,
-      "url": "https://github.com/eyge102/a7y18lte_ota/releases/download/v5-20261223/lineage-24.0-20261223-UNOFFICIAL-a7y18lte-v5.zip",
-      "version": "24.0"
-    }
-  ]
-}
+[
+  {
+    "date": "2026-12-23",
+    "datetime": 1798050840,
+    "files": [
+      {
+        "date": "2026-12-23",
+        "datetime": 1798050840,
+        "filename": "lineage-24.0-20261223-UNOFFICIAL-a7y18lte-v5.zip",
+        "filepath": "/v5-20261223/lineage-24.0-20261223-UNOFFICIAL-a7y18lte-v5.zip",
+        "os_patch_level": "2026-12-01",
+        "os_sdk_level": 37,
+        "sha1": "d467e60445d5a4209d46bd386cbbc817dc36e7e9",
+        "sha256": "486b9b139cf1bb94220ed2a4105e9e59a1bfd84ffed391bc0a338dc8894b2598",
+        "size": 1071200568,
+        "type": "UNOFFICIAL",
+        "url": "https://github.com/eyge102/a7y18lte_ota/releases/download/v5-20261223/lineage-24.0-20261223-UNOFFICIAL-a7y18lte-v5.zip"
+      }
+    ],
+    "type": "UNOFFICIAL",
+    "version": "24.0"
+  }
+]
