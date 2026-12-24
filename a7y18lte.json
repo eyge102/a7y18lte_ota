@@ -1,20 +1,20 @@
 [
   {
-    "date": "2026-12-23",
-    "datetime": 1798050840,
+    "date": "2026-12-24",
+    "datetime": 1798122229,
     "files": [
       {
-        "date": "2026-12-23",
-        "datetime": 1798050840,
-        "filename": "lineage-24.0-20261223-UNOFFICIAL-a7y18lte-v5.zip",
-        "filepath": "/v5-20261223/lineage-24.0-20261223-UNOFFICIAL-a7y18lte-v5.zip",
+        "date": "2026-12-24",
+        "datetime": 1798122229,
+        "filename": "lineage-24.0-20261224-UNOFFICIAL-a7y18lte-v6.zip",
+        "filepath": "/v6-20261224/lineage-24.0-20261224-UNOFFICIAL-a7y18lte-v6.zip",
         "os_patch_level": "2026-12-01",
         "os_sdk_level": 37,
-        "sha1": "d467e60445d5a4209d46bd386cbbc817dc36e7e9",
-        "sha256": "486b9b139cf1bb94220ed2a4105e9e59a1bfd84ffed391bc0a338dc8894b2598",
-        "size": 1071200568,
+        "sha1": "5f649ecb7dabb27bbd5cf635a1430f1c2e5401b1",
+        "sha256": "15b213d325ddefa91b934f2f6201b2358a6378b57b8093b3c9ac4a9b7c5bf871",
+        "size": 943833510,
         "type": "UNOFFICIAL",
-        "url": "https://github.com/eyge102/a7y18lte_ota/releases/download/v5-20261223/lineage-24.0-20261223-UNOFFICIAL-a7y18lte-v5.zip"
+        "url": "https://github.com/eyge102/a7y18lte_ota/releases/download/v6-20261224/lineage-24.0-20261224-UNOFFICIAL-a7y18lte-v6.zip"
       }
     ],
     "type": "UNOFFICIAL",
